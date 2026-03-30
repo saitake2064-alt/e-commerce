@@ -25,7 +25,7 @@ if (isset($_GET['data'])) {
 }
 
 // ===== CREATE PAYMENT =====
-$total_amount = 100;
+$total_amount = 70;
 $transaction_uuid = "TXN_" . time();
 
 $message = "total_amount={$total_amount},transaction_uuid={$transaction_uuid},product_code={$product_code}";
@@ -56,7 +56,8 @@ $signature = generateSignature($message, $secret_key);
     <input type="hidden" name="signed_field_names" value="total_amount,transaction_uuid,product_code">
     <input type="hidden" name="signature" value="<?php echo $signature; ?>">
 
-    <button type="submit">Pay Rs. 100</button>
+    <input type="text" name="amount" placeholder="Enter Your Amount">
+    <button type="submit">Pay Via ESEWA</button>
 </form>
 
 </body>
