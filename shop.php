@@ -1,3 +1,13 @@
+<?php
+  include("header.php")
+?>
+
+
+
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,11 +18,11 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <section id = "header">
+  <!-- <section id = "header">
     <a href="#"><image src="./image/logo.jpeg" class="logo"  width="125px"alt=""></image></a>
     <div>
         <ul id="navbar">
-            <li><a href="home.html">Home</a></li>
+            <li><a href="index.php">Home</a></li>
             <li><a class="active" href="shop.html">Shop</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="about.html">About</a></li>
@@ -20,7 +30,7 @@
             <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
         </ul>
     </div>
-  </section>
+  </section> -->
   <section id="page-header">
     <h2>Quality Products. Great Prices.</h2>
     <p><b>Shop easy and fast with trusted products.</b></p>

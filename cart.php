@@ -1,7 +1,7 @@
 <?php
+include("header.php");
 session_start();
 include("connection/connection.php");
-include("header.php");
 
 // ADD TO CART
 if (isset($_GET['id'])) {

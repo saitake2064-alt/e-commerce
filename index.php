@@ -8,21 +8,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <section id = "header">
-    <a href="#"><image src="./image/logo.jpeg" class="logo"  width="125px"alt=""></image></a>
-    <div>
-        <ul id="navbar">
-            <li><a class="active" href="home.html">Home</a></li>
-            <li><a href="shop.html">Shop</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">contact</a></li>
-            <a href="cart.php?id=1">
-    <i class="fas fa-shopping-cart cart-icon"></i>
-</a>
-        </ul>
-    </div>
-  </section>
  <?php
 session_start();
 include("connection/connection.php"); // Make sure this connects to your ecommerce database
